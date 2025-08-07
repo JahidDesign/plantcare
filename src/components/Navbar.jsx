@@ -70,7 +70,7 @@ const Navbar = () => {
     { to: "/add-blog", label: "Add Blog", auth: "private" },
     { to: "/my-plants", label: "My Plants", auth: "private" },
     { to: "/login", label: "Login", auth: "guest" },
-    { to: "/signup", label: "Register", auth: "guest" },
+    
   ];
 
   const filteredLinks = menuItems.filter((item) => {
